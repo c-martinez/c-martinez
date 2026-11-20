@@ -46,11 +46,11 @@ I'm interested in [Open Science](https://www.unesco.org/en/open-science), Open S
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#472](https://github.com/NLeSC/guide/pull/472#issuecomment-6600884705) in [NLeSC/guide](https://github.com/NLeSC/guide)
-2. ❗ Opened issue [#118](https://github.com/rse-council/researchsoftware.org/issues/118) in [rse-council/researchsoftware.org](https://github.com/rse-council/researchsoftware.org)
-3. 🗣 Commented on [#351](https://github.com/NLeSC/guide/issues/351#issuecomment-6575951984) in [NLeSC/guide](https://github.com/NLeSC/guide)
-4. 🎉 Merged PR [#186](https://github.com/nl-rse/website/pull/186) in [nl-rse/website](https://github.com/nl-rse/website)
-5. 💪 Opened PR [#186](https://github.com/nl-rse/website/pull/186) in [nl-rse/website](https://github.com/nl-rse/website)
+1. 🗣 Commented on [#122](https://github.com/rse-council/researchsoftware.org/pull/122#issuecomment-6989073596) in [rse-council/researchsoftware.org](https://github.com/rse-council/researchsoftware.org)
+2. 🗣 Commented on [#118](https://github.com/rse-council/researchsoftware.org/issues/118#issuecomment-6980968323) in [rse-council/researchsoftware.org](https://github.com/rse-council/researchsoftware.org)
+3. 🗣 Commented on [#105](https://github.com/NLeSC/blog/pull/105#issuecomment-6946317946) in [NLeSC/blog](https://github.com/NLeSC/blog)
+4. 🗣 Commented on [#176](https://github.com/nl-rse/website/issues/176#issuecomment-6921386557) in [nl-rse/website](https://github.com/nl-rse/website)
+5. 🗣 Commented on [#176](https://github.com/nl-rse/website/issues/176#issuecomment-6921215267) in [nl-rse/website](https://github.com/nl-rse/website)
 <!--END_SECTION:activity-->
 
 ## ![GitHub](icons/github-original.png) My GitHub stats

@@ -46,11 +46,11 @@ I'm interested in [Open Science](https://www.unesco.org/en/open-science), Open S
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#122](https://github.com/rse-council/researchsoftware.org/pull/122#issuecomment-6989073596) in [rse-council/researchsoftware.org](https://github.com/rse-council/researchsoftware.org)
-2. 🗣 Commented on [#118](https://github.com/rse-council/researchsoftware.org/issues/118#issuecomment-6980968323) in [rse-council/researchsoftware.org](https://github.com/rse-council/researchsoftware.org)
-3. 🗣 Commented on [#105](https://github.com/NLeSC/blog/pull/105#issuecomment-6946317946) in [NLeSC/blog](https://github.com/NLeSC/blog)
-4. 🗣 Commented on [#176](https://github.com/nl-rse/website/issues/176#issuecomment-6921386557) in [nl-rse/website](https://github.com/nl-rse/website)
-5. 🗣 Commented on [#176](https://github.com/nl-rse/website/issues/176#issuecomment-6921215267) in [nl-rse/website](https://github.com/nl-rse/website)
+1. 💪 Opened PR [#193](https://github.com/nl-rse/website/pull/193) in [nl-rse/website](https://github.com/nl-rse/website)
+2. ❗ Opened issue [#192](https://github.com/nl-rse/website/issues/192) in [nl-rse/website](https://github.com/nl-rse/website)
+3. ❗ Opened issue [#1407](https://github.com/ElixirTeSS/TeSS/issues/1407) in [ElixirTeSS/TeSS](https://github.com/ElixirTeSS/TeSS)
+4. ℹ️ Labeled issue [#1407](https://github.com/ElixirTeSS/TeSS/issues/1407) in [ElixirTeSS/TeSS](https://github.com/ElixirTeSS/TeSS)
+5. 🗣 Commented on [#105](https://github.com/NLeSC/blog/pull/105#issuecomment-7160448686) in [NLeSC/blog](https://github.com/NLeSC/blog)
 <!--END_SECTION:activity-->
 
 ## ![GitHub](icons/github-original.png) My GitHub stats

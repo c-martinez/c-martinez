@@ -46,11 +46,11 @@ I'm interested in [Open Science](https://www.unesco.org/en/open-science), Open S
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#193](https://github.com/nl-rse/website/pull/193) in [nl-rse/website](https://github.com/nl-rse/website)
-2. ❗ Opened issue [#192](https://github.com/nl-rse/website/issues/192) in [nl-rse/website](https://github.com/nl-rse/website)
-3. ❗ Opened issue [#1407](https://github.com/ElixirTeSS/TeSS/issues/1407) in [ElixirTeSS/TeSS](https://github.com/ElixirTeSS/TeSS)
-4. ℹ️ Labeled issue [#1407](https://github.com/ElixirTeSS/TeSS/issues/1407) in [ElixirTeSS/TeSS](https://github.com/ElixirTeSS/TeSS)
-5. 🗣 Commented on [#105](https://github.com/NLeSC/blog/pull/105#issuecomment-7160448686) in [NLeSC/blog](https://github.com/NLeSC/blog)
+1. ❗ Opened issue [#476](https://github.com/NLeSC/guide/issues/476) in [NLeSC/guide](https://github.com/NLeSC/guide)
+2. 🗣 Commented on [#475](https://github.com/NLeSC/guide/issues/475#issuecomment-7405903664) in [NLeSC/guide](https://github.com/NLeSC/guide)
+3. 🗣 Commented on [#465](https://github.com/NLeSC/guide/issues/465#issuecomment-7405885450) in [NLeSC/guide](https://github.com/NLeSC/guide)
+4. 🔒 Closed issue [#465](https://github.com/NLeSC/guide/issues/465) in [NLeSC/guide](https://github.com/NLeSC/guide)
+5. 🗣 Commented on [#4731](https://github.com/the-turing-way/the-turing-way/pull/4731#issuecomment-7382063633) in [the-turing-way/the-turing-way](https://github.com/the-turing-way/the-turing-way)
 <!--END_SECTION:activity-->
 
 ## ![GitHub](icons/github-original.png) My GitHub stats
